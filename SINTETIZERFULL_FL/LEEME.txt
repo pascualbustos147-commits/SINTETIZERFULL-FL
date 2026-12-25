@@ -1,0 +1,5 @@
+SINTETIZERFULL FL
+
+1. Descomprimí el ZIP.
+2. Abrí index.html con Chrome, Edge o Firefox.
+3. Tocá una tecla. Teclado de la compu: A W S E D...
